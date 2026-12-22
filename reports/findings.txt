@@ -1,0 +1,5 @@
+1. The dataset contains 8 unique employees.
+2. IT has the highest employee headcount with 3 employees.
+3. Finance has the highest average salary.
+4. Two missing salaries were filled using the median.
+5. Marketing has no employees.
